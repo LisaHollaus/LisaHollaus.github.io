@@ -26,7 +26,7 @@
 
 	<!-- mobile specific metas
 	================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
  	<!-- CSS
    ================================================== -->
@@ -144,7 +144,7 @@
 	    <p data-i18n="profileBody">I graduated in 2026 with a B.Sc. in Informatics, specialising in Data Science, at IMC University of Applied Sciences Krems. Before tech, I trained as a confectioner, worked in agriculture and an office, and spent 1.5 years travelling through Europe and the Americas. That path taught me to adapt quickly and work independently.</p>
 
 	    <h2 data-i18n="focusHeading">Focus Areas</h2>
-	    <p data-i18n="focusBody">Data science, bioinformatics, web development, databases, and UX research.</p>
+	    <p data-i18n="focusBody">Data science, bioinformatics, web development, databases, and UX research/testing.</p>
 
    		</div>
             <div class="col-seven tab-full">
@@ -524,215 +524,38 @@
 	<!-- portfolio content --> 
 
 	<h2 class="project-group-title" data-i18n="featuredProjects">Featured projects</h2>
-	<div class="row portfolio-content">
-
-  		<div class="col-six tab-full">
-        <div class="project-card">
-
-            <a class="project-image-link" href="#modal-gsva"
-	       aria-label="Open enlarged view of Gene Set Variation Analysis" data-i18n-aria-label="openGsvaImage">
-                <img src="images/portfolio/gsva_heatmap.png"
-		     alt="Gene Set Variation Analysis" data-i18n-alt="gsvaImageAlt">
-            </a>
-
-	    <h3 data-i18n="gsvaTitle">Gene Set Variation Analysis</h3>
-
-	    <p class="project-type" data-i18n="bioinformaticsProject">
-                Bioinformatics Project
-            </p>
-
-	    <p data-i18n="gsvaDescription">
-                Applied gene set variation analysis to tumor gene-expression data, then used clustering to identify patterns.
-            </p>
-
-            <p>
-		<strong style="color: #000000;" data-i18n="toolsMethods">Tools &amp; methods:</strong><br>
-		<span data-i18n="gsvaTools">R · Bioinformatics · Data Analysis · GSVA · Clustering</span>
-            </p>
-        </div>
-    </div>
-
-
-    <div class="col-six tab-full">
-        <div class="project-card">
-		
-			<a class="project-image-link" href="#modal-ecg"
-			   aria-label="Open enlarged view of ECG clustering results" data-i18n-aria-label="openEcgImage">
-                <img src="images/portfolio/big_data_barplot_k3.png"
-		     alt="ECG Clustering Results" data-i18n-alt="ecgImageAlt">
-            </a>
-
-	    <h3 data-i18n="ecgTitle">ECG Arrhythmia Exploratory Data Analysis</h3>
-
-	    <p class="project-type" data-i18n="bigDataProject">
-                Big Data Project
-            </p>
-
-	    <p data-i18n="ecgDescription">
-                Built neural-network classifiers and used clustering to analyze ECG data and evaluate model performance.
-            </p>
-
-            <p>
-		<strong style="color: #000000;" data-i18n="toolsMethods">Tools &amp; methods:</strong><br>
-		<span data-i18n="ecgTools">Python · Wavelet Transform · Feature Engineering · Neural Networks · k-means</span>
-            </p>
-
-        </div>
-    </div>
-
-
-    <div class="col-six tab-full">
-        <div class="project-card">
-
-            <a class="project-image-link" href="#modal-flood"
-	       aria-label="Open enlarged view of Flood Information Platform" data-i18n-aria-label="openFloodImage">
-                <img src="images/portfolio/flood-platform.png"
-		    alt="Flood Information Platform" data-i18n-alt="floodImageAlt">
-            </a>
-
-	    <h3 data-i18n="floodTitle">Flood Information Platform</h3>
-
-	    <p class="project-type" data-i18n="scrumWebProject">
-                Scrum Web Development Project
-            </p>
-
-	    <p data-i18n="floodDescription">
-                Developed a Django web application for managing flood information, with historical and real-time data.
-            </p>
-
-            <p>
-	       <strong style="color: #000000;" data-i18n="toolsMethods">Tools &amp; methods:</strong><br>
-		<span data-i18n="floodTools">Python · Django · Web Development · Scrum</span>
-            </p>
-
-            <a href="https://github.com/Christian-Hummel/IMC-AFS-Group1" target="_blank" rel="noopener">
-		<span data-i18n="viewGithub">View source code on GitHub &rarr;</span>
-            </a>
-
-        </div>
-    </div>
-
-	</div>
+	<div id="featured-projects" class="row portfolio-content"></div>
 	<h2 class="project-group-title" data-i18n="moreProjects">More projects</h2>
-	<div class="row portfolio-content">
+	<div id="more-projects" class="row portfolio-content"></div>
+	<p id="project-load-error" class="project-load-error" role="alert" hidden></p>
 
-    <div class="col-six tab-full">
-        <div class="project-card">
+	<template id="project-card-template">
+		<div class="col-six tab-full">
+			<div class="project-card">
+				<div class="project-image-slot"></div>
+				<h3></h3>
+				<p class="project-type"></p>
+				<p class="project-description"></p>
+				<p class="project-tools">
+					<strong class="project-tools-label"></strong><br>
+					<span></span>
+				</p>
+				<p class="project-action"><a><span></span></a></p>
+			</div>
+		</div>
+	</template>
 
-	    <h3 data-i18n="trainTicketTitle">Train Ticket System</h3>
-
-	    <p class="project-type" data-i18n="databaseProject">
-                Database Project
-            </p>
-
-	    <p data-i18n="trainTicketDescription">
-                Designed and implemented relational and graph database structures for a train-ticket system.
-            </p>
-
-            <p>
-		<strong style="color: #000000;" data-i18n="toolsMethods">Tools &amp; methods:</strong><br>
-		<span data-i18n="trainTicketTools">MariaDB · Neo4j · Database Schema Design</span>
-            </p>
-
-            <a href="https://github.com/LisaHollaus/TRAITS-TRAInTicketingSystem" target="_blank" rel="noopener">
-		<span data-i18n="viewGithub">View source code on GitHub &rarr;</span>
-            </a>
-
-        </div>
-    </div>
-
-
-    <div class="col-six tab-full">
-        <div class="project-card">
-
-	    <h3 data-i18n="usabilityTitle">Manual vs AI-Simulated Usability Testing</h3>
-
-	    <p class="project-type" data-i18n="bachelorThesis">
-                Bachelor Thesis
-            </p>
-
-	    <p data-i18n="usabilityDescription">
-                Compared traditional and AI-simulated usability testing in a real-world scenario.
-            </p>
-
-            <p>
-		<strong style="color: #000000;" data-i18n="toolsMethods">Tools &amp; methods:</strong><br>
-		<span data-i18n="usabilityTools">UX Research · OpenAI's ChatGPT Agent model · Usability Testing</span>
-            </p>
-
-	    <a href="docs/bachelor-thesis_Hollaus.pdf" download data-i18n="downloadThesis">Download bachelor thesis (PDF) &rarr;</a>
-
-        </div>
-    </div>
-
-	<div class="col-six tab-full">
-    <div class="project-card">
-
-	<h3 data-i18n="pdfMergerTitle">PDF File Merger</h3>
-
-	<p class="project-type" data-i18n="hobbyAutomation">
-            Hobby Automation Project
-        </p>
-
-	<p data-i18n="pdfMergerDescription">
-            Built a lightweight Python app that merges PDFs in each folder into a single document, helping me organize study materials.
-        </p>
-
-        <p>
-	    <strong style="color: #000000;" data-i18n="toolsMethods">Tools &amp; methods:</strong><br>
-	    <span data-i18n="pdfMergerTools">Python · PyPDF2 · File Handling</span>
-        </p>
-
-        <p>
-            <a href="https://github.com/LisaHollaus/Pdf-file-merger" target="_blank" rel="noopener">
-		<span data-i18n="viewGithub">View source code on GitHub &rarr;</span>
-            </a>
-        </p>
-
-    </div>
-    </div>
-
-</div>
-
-    <!-- Enlarged portfolio images -->
-    <div id="modal-gsva" class="popup-modal project-popup mfp-hide">
-        <div class="media">
-	    <img src="images/portfolio/gsva_heatmap.png" alt="Gene Set Variation Analysis" data-i18n-alt="gsvaImageAlt" />
-        </div>
-        <div class="description-box">
-	    <h4 data-i18n="gsvaTitle">Gene Set Variation Analysis</h4>
-	    <div class="categories" data-i18n="bioinformaticsProject">Bioinformatics Project</div>
-        </div>
-        <div class="link-box">
-	    <a href="#" class="popup-modal-dismiss" data-i18n="close">Close</a>
-        </div>
-    </div>
-
-    <div id="modal-ecg" class="popup-modal project-popup mfp-hide">
-        <div class="media">
-	    <img src="images/portfolio/big_data_barplot_k3.png" alt="ECG Clustering Results" data-i18n-alt="ecgImageAlt" />
-        </div>
-        <div class="description-box">
-	    <h4 data-i18n="ecgTitle">ECG Arrhythmia Exploratory Data Analysis</h4>
-	    <div class="categories" data-i18n="bigDataProject">Big Data Project</div>
-        </div>
-        <div class="link-box">
-	    <a href="#" class="popup-modal-dismiss" data-i18n="close">Close</a>
-        </div>
-    </div>
-
-    <div id="modal-flood" class="popup-modal project-popup mfp-hide">
-        <div class="media">
-	    <img src="images/portfolio/flood-platform.png" alt="Flood Information Platform" data-i18n-alt="floodImageAlt" />
-        </div>
-        <div class="description-box">
-	    <h4 data-i18n="floodTitle">Flood Information Platform</h4>
-	    <div class="categories" data-i18n="scrumWebProject">Scrum Web Development Project</div>
-        </div>
-        <div class="link-box">
-	    <a href="#" class="popup-modal-dismiss" data-i18n="close">Close</a>
-        </div>
-    </div>
+	<template id="project-modal-template">
+		<div class="popup-modal project-popup mfp-hide">
+			<div class="media"></div>
+			<div class="description-box">
+				<h4></h4>
+				<div class="categories"></div>
+			</div>
+			<div class="link-box"><a href="#" class="popup-modal-dismiss"></a></div>
+		</div>
+	</template>
+	<div id="project-modals"></div>
 
 	</section> <!-- /portfolio --> 
 
@@ -815,6 +638,7 @@
    <script src="js/plugins.js"></script>
    <script src="js/main.js"></script>
    <script src="js/language-toggle.js"></script>
+   <script src="js/portfolio.js"></script>
 
 </body>
 

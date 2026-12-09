@@ -1,0 +1,169 @@
+[
+  {
+    "id": "gsva",
+    "group": "featured",
+    "title": {
+      "en": "Gene Set Variation Analysis",
+      "de": "Gen-Set-Variationsanalyse"
+    },
+    "category": {
+      "en": "Bioinformatics Project",
+      "de": "Bioinformatikprojekt"
+    },
+    "description": {
+      "en": "Applied gene set variation analysis to tumor gene-expression data, then used clustering to identify patterns.",
+      "de": "Ich wandte die Gen-Set-Variationsanalyse auf Tumor-Genexpressionsdaten an und nutzte anschließendes Clustering, um Muster zu erkennen."
+    },
+    "tools": {
+      "en": "R · Bioinformatics · Data Analysis · GSVA · Clustering",
+      "de": "R · Bioinformatik · Datenanalyse · GSVA · Clustering"
+    },
+    "image": "images/portfolio/gsva_heatmap.png",
+    "imageAlt": {
+      "en": "Gene Set Variation Analysis",
+      "de": "Heatmap zur Gen-Set-Variationsanalyse"
+    }
+  },
+  {
+    "id": "ecg",
+    "group": "featured",
+    "title": {
+      "en": "ECG Arrhythmia Exploratory Data Analysis",
+      "de": "Explorative Datenanalyse von EKG-Arrhythmien"
+    },
+    "category": {
+      "en": "Big Data Project",
+      "de": "Big-Data-Projekt"
+    },
+    "description": {
+      "en": "Built neural-network classifiers and used clustering to analyze ECG data and evaluate model performance.",
+      "de": "Ich entwickelte Klassifikatoren mit neuronalen Netzen und nutzte Clustering, um EKG-Daten zu analysieren und die Modellleistung zu bewerten."
+    },
+    "tools": {
+      "en": "Python · Wavelet Transform · Feature Engineering · Neural Networks · k-means",
+      "de": "Python · Wavelet-Transformation · Merkmalsentwicklung · Neuronale Netze · k-Means"
+    },
+    "image": "images/portfolio/big_data_barplot_k3.png",
+    "imageAlt": {
+      "en": "ECG Clustering Results",
+      "de": "Ergebnisse der EKG-Clusteranalyse"
+    }
+  },
+  {
+    "id": "flood",
+    "group": "featured",
+    "title": {
+      "en": "Flood Information Platform",
+      "de": "Hochwasser-Informationsplattform"
+    },
+    "category": {
+      "en": "Scrum Web Development Project",
+      "de": "Scrum-Webentwicklungsprojekt"
+    },
+    "description": {
+      "en": "Developed a Django web application for managing flood information, with historical and real-time data.",
+      "de": "Ich entwickelte eine Django-Webanwendung zur Verwaltung von Hochwasserinformationen mit historischen und aktuellen Daten."
+    },
+    "tools": {
+      "en": "Python · Django · Web Development · Scrum",
+      "de": "Python · Django · Webentwicklung · Scrum"
+    },
+    "image": "images/portfolio/flood-platform.png",
+    "imageAlt": {
+      "en": "Flood Information Platform",
+      "de": "Hochwasser-Informationsplattform"
+    },
+    "action": {
+      "href": "https://github.com/Christian-Hummel/IMC-AFS-Group1",
+      "label": {
+        "en": "View source code on GitHub →",
+        "de": "Quellcode auf GitHub ansehen →"
+      },
+      "external": true
+    }
+  },
+  {
+    "id": "train-ticket",
+    "group": "more",
+    "title": {
+      "en": "Train Ticket System",
+      "de": "Zugticketsystem"
+    },
+    "category": {
+      "en": "Database Project",
+      "de": "Datenbankprojekt"
+    },
+    "description": {
+      "en": "Designed and implemented relational and graph database structures for a train-ticket system.",
+      "de": "Ich entwarf und implementierte relationale und Graphdatenbankstrukturen für ein Zugticketsystem."
+    },
+    "tools": {
+      "en": "MariaDB · Neo4j · Database Schema Design",
+      "de": "MariaDB · Neo4j · Datenbankschema-Entwurf"
+    },
+    "action": {
+      "href": "https://github.com/LisaHollaus/TRAITS-TRAInTicketingSystem",
+      "label": {
+        "en": "View source code on GitHub →",
+        "de": "Quellcode auf GitHub ansehen →"
+      },
+      "external": true
+    }
+  },
+  {
+    "id": "usability-testing",
+    "group": "more",
+    "title": {
+      "en": "Manual vs AI-Simulated Usability Testing",
+      "de": "Manuelle vs. KI-simulierte Usability-Tests"
+    },
+    "category": {
+      "en": "Bachelor Thesis",
+      "de": "Bachelorarbeit"
+    },
+    "description": {
+      "en": "Compared traditional and AI-simulated usability testing in a real-world scenario.",
+      "de": "Ich verglich traditionelle und KI-simulierte Usability-Tests in einem realitätsnahen Szenario."
+    },
+    "tools": {
+      "en": "UX Research · OpenAI's ChatGPT Agent model · Usability Testing",
+      "de": "UX-Forschung · ChatGPT-Agentenmodell von OpenAI · Usability-Tests"
+    },
+    "action": {
+      "href": "docs/bachelor-thesis_Hollaus.pdf",
+      "label": {
+        "en": "Download bachelor thesis (PDF) →",
+        "de": "Bachelorarbeit herunterladen (PDF) →"
+      },
+      "download": true
+    }
+  },
+  {
+    "id": "pdf-merger",
+    "group": "more",
+    "title": {
+      "en": "PDF File Merger",
+      "de": "PDF-Dateien zusammenführen"
+    },
+    "category": {
+      "en": "Hobby Automation Project",
+      "de": "Automatisierungsprojekt als Hobby"
+    },
+    "description": {
+      "en": "Built a lightweight Python app that merges PDFs in each folder into a single document, helping me organize study materials.",
+      "de": "Ich entwickelte eine schlanke Python-App, die PDFs in jedem Ordner zu einem Dokument zusammenführt und mir hilft, Lernmaterialien zu organisieren."
+    },
+    "tools": {
+      "en": "Python · PyPDF2 · File Handling",
+      "de": "Python · PyPDF2 · Dateiverarbeitung"
+    },
+    "action": {
+      "href": "https://github.com/LisaHollaus/Pdf-file-merger",
+      "label": {
+        "en": "View source code on GitHub →",
+        "de": "Quellcode auf GitHub ansehen →"
+      },
+      "external": true
+    }
+  }
+]

@@ -78,15 +78,56 @@ body.impressum-page {
 
 @media only screen and (max-width:768px) {
    .impressum-page main {
-      padding: 10rem 2rem 5rem;
+      padding: 9rem 1.2rem 4rem;
+   }
+
+   .impressum-page main > .row {
+      width: 100%;
+      margin: 0 auto;
+      padding: 0;
    }
 
    .impressum-page .impressum-content {
-      padding: 4rem 3rem;
+      box-sizing: border-box;
+      width: 100%;
+      padding: 2.4rem;
    }
 
    .impressum-page .impressum-toolbar {
       align-items: flex-start;
       flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2.4rem;
+   }
+
+   .impressum-page .back-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+   }
+
+   .impressum-page .impressum-content p,
+   .impressum-page .impressum-content li {
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+   }
+
+   .impressum-page .impressum-content h2 {
+      margin-top: 3rem;
+   }
+
+   .impressum-page .impressum-content ul {
+      margin-left: 1.6rem;
+   }
+}
+
+@media only screen and (max-width:400px) {
+   .impressum-page main {
+      padding-right: 1rem;
+      padding-left: 1rem;
+   }
+
+   .impressum-page .impressum-content {
+      padding: 1.8rem;
    }
 }

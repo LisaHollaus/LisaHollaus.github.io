@@ -2618,8 +2618,12 @@ footer .copyright span:last-child::after {
 	line-height: 1.1;
 	letter-spacing: -.03em;
 	max-width: 1000px;
-	margin: 3.6rem 20rem 2rem;
+	margin: 3.6rem auto 2rem;
 	padding: 0 2rem;
+}
+#portfolio .project-load-error {
+	color: #FFFFFF;
+	text-align: center;
 }
 #portfolio .section-intro .lead,
 #portfolio .section-intro a {
@@ -2724,6 +2728,76 @@ footer .copyright span:last-child::after {
 	display: block;
 	width: auto;
 	padding: 0;
+}
+
+@media only screen and (max-width:768px) {
+	#about .about-content {
+		box-sizing: border-box;
+		width: 100%;
+		margin: 0 auto 3.6rem;
+	}
+
+	#contact .contact-info {
+		margin: 2rem auto 0;
+	}
+
+	header .menu-toggle {
+		width: 44px;
+		height: 44px;
+		margin-top: 0;
+	}
+
+	header .language-toggle {
+		width: 44px;
+		min-width: 44px;
+		height: 44px;
+		padding: 0;
+	}
+
+	.intro-social li {
+		margin: 0 4px;
+	}
+
+	.intro-social li a,
+	footer .footer-social li a {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 44px;
+	}
+
+	footer .footer-social li {
+		margin: 0 3px;
+	}
+
+	footer .copyright a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+	}
+}
+
+@media only screen and (max-width:400px) {
+	#intro .row {
+		box-sizing: border-box;
+		width: 100%;
+	}
+
+	.intro-content .button {
+		padding: 0 1.8rem !important;
+		letter-spacing: .15rem;
+	}
+
+	.intro-content .button::after {
+		left: .6rem;
+	}
+}
+
+@media only screen and (max-width:340px) {
+	.intro-content h1 {
+		font-size: 3.6rem !important;
+	}
 }
 
 @media only screen and (max-width: 600px) {

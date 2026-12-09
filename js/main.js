@@ -41,8 +41,9 @@
   	$(".fluid-video-wrapper").fitVids();
 
 
-   $('.project-image-link').magnificPopup({
+   $('#portfolio').magnificPopup({
 
+      delegate: '.project-image-link',
       type:'inline',
       fixedContentPos: false,
       removalDelay: 300,
@@ -200,7 +201,8 @@
 		if (!cards || cards.length === 0) return;
 
 		if ('IntersectionObserver' in window) {
-			var io = new IntersectionObserver(function(entries, observer) {
+			if (revealObserver) revealObserver.disconnect();
+			revealObserver = new IntersectionObserver(function(entries, observer) {
 				entries.forEach(function(entry) {
 					if (entry.isIntersecting) {
 						entry.target.classList.add('is-revealed');
@@ -209,12 +211,15 @@
 				});
 			}, { root: null, rootMargin: '0px', threshold: 0.12 });
 
-			cards.forEach(function(card) { io.observe(card); });
+			cards.forEach(function(card) { revealObserver.observe(card); });
 		} else {
 			// Fallback for older browsers: reveal all
 			cards.forEach(function(card) { card.classList.add('is-revealed'); });
 		}
 	}
+
+	var revealObserver = null;
+	document.addEventListener('portfolioProjectsRendered', initReveal);
 
 	if (document.readyState === 'loading') {
 		document.addEventListener('DOMContentLoaded', initReveal);
